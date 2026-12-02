@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form's Inputs</title>
+</head>
+<body>
+    <h1>Inputs</h1>
+    <!-- get = transfer data in text form -->
+    <form action="" method="get" accept-charset="UTF-8" autocomplete="on" enctype="text/plain">
+        <label for="funame">Full Name: </label>
+        <input type="text" placeholder="Mohammad Deepak" name="" id="funame" required><br><br>
+        
+        <label for="faname">Father's Name: </label>
+        <input type="text" placeholder="Ram Khan" name="" value="Mr. " id="faname"><br><br>
+
+        <label for="sweek">Select Week: </label>
+        <input type="week" name="" id="sweek"><br><br>
+
+        <select name="editors" id="" multiple>
+            <option value="notepad">notepad</option>
+            <option value="vscode">vscode</option>
+            <option value="sublime">sublime</option>
+        </select><br><br>
+
+        <input list="editors" name="editor">
+        <datalist id="editors">
+            <option value="notepad">notepad</option>
+            <option value="vscode">vscode</option>
+            <option value="sublime">sublime</option>            
+        </datalist><br><br>
+
+        <input type="hidden" name="">
+        <input type="reset" value="Reset">
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
