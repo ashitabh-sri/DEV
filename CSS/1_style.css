@@ -1,0 +1,76 @@
+/* Universal Selector */
+* {
+    color: whitesmoke;
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    background-color: black;
+}
+
+h1 {
+    border: solid 5px yellow;
+    border-radius: 15px;
+    width: 260px;
+    /* height: 50px; */
+    padding: 10px;
+    margin: 30px;
+}
+
+span {
+    display: inline;
+    background-color: rgb(144, 123, 123);
+    padding: 10px;
+    margin: 10px;
+}
+
+div {
+    display: block;
+    background-color: grey;
+    /* width: 100px; */
+    height: 100px;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    display: inline-block;
+    /* display: none; */
+    width: 100px;
+    font-size: 20pt;
+    background-color: yellow;
+    color: black;
+    padding: 10px;
+    margin: 20px;
+}
+/* Class */
+.redbg {
+    background-color: red;
+    border: dotted 2px white;
+    border-radius: 5px;
+    width: 800px;
+    /* height: 80px; */
+    padding: 30px;
+    margin: 20px;
+}
+
+.bluebg {
+    background-color: blue;
+    border: dashed 2px gold;
+    border-radius: 5px;
+    width: 600px;
+    /* height: 60px; */
+    padding: 20px 40px;
+    margin: 20px;
+}
+
+.greenbg {
+    background-color: green;
+    border: groove 2px indigo;
+    border-radius: 5px;
+    width: 700px;
+    /* height: 70px; */
+    padding: 20px 30px 40px 50px;
+    margin: 20px;
+}

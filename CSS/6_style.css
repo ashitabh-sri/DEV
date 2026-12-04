@@ -1,0 +1,40 @@
+/* Laptop First Design */
+.container {
+    width: 60%;
+    margin: auto;
+    background-color: yellow;
+}
+
+/* For Tablet screens */
+@media (max-width: 768px) {
+    .container {
+        width: 80%;
+    }
+}
+
+/* For Mobile screens */
+@media (max-width: 600px) {
+    .container {
+        width: 100%;
+        
+    }
+}
+
+/* Mobile First Design*/
+.container1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.box {
+    background: pink;
+    padding: 20px;
+}
+
+/* Larger screens */
+@media (min-width: 768px) {
+    .container1 {
+        flex-direction: row;
+    }
+}

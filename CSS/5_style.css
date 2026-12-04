@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(20, 20, 20);
+    color: white;
+}
+.element{
+    padding: 20px;
+    height: 300px;
+    width: 400px;
+    background-color: yellow;
+    color: white;
+    /* position: relative; */
+    /* position: fixed; */
+    position: sticky;
+    top: 100px;
+    left: 1px;
+}
+.parent{
+    padding: 30px;
+    width: 500px;
+    background-color: rgb(99, 96, 96);
+    position: relative;
+    text-align: center;
+}
+.child{
+    padding: 20px;
+    background-color: blue;
+    position: absolute;
+    top: 0;
+    right: 0;
+    /* Order of Layer */
+    z-index: 1;
+}

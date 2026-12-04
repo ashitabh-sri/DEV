@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    color: yellow;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button{
+    box-shadow: 4px 2px 3px;
+}
+
+/* ID only works for one */
+#send {
+    color: red
+}
+
+/* Class works for multiple */
+.green {
+    color: green;
+}

@@ -1,0 +1,42 @@
+body{
+    min-height: 800px;
+    background-color: black;
+    border: 8px solid white;
+    display: flex;
+    gap: 20px;
+    /* row-gap: 20px;
+    column-gap: 10px; */
+    /* flex-direction: row; */
+    /* Responsive Line Breaks
+    flex-wrap: wrap; */
+    /* Main Axis Alignment
+    justify-content: center; */
+    /* Cross Axis Alignment
+    align-items: center;
+    align-content: center; */
+}
+#box1{
+    /* flex-grow: 5; */
+    flex-shrink: 0;
+    /* align-self: flex-end; */
+    margin-right: auto;
+}
+.box {
+    /* flex-grow: 1; */
+    /* max-width: 300px; */
+    flex-shrink: 1;
+    min-width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    font-size: 40pt;
+}
+/* Window Size of Viewport*/
+@media(max-width: 575px){
+    body{
+        flex-wrap: wrap;
+    }
+}
